@@ -1,3 +1,4 @@
+![](https://i.ibb.co/sbtcY2T/Original-Logo.png)
 # **Admin Commands:**
 1. /mereload
     description: reloads the config.
