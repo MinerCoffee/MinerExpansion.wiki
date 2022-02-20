@@ -33,7 +33,7 @@
     description: nightvision toggles on for the player.
 5. /vaultbal
     description: Player's current balance.
-### **Permissions**
+### **Permissions:**
 1.   rtp.others
     description: perms to teleport with rtp command.
 2.   miner.nightvision
