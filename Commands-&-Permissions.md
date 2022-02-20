@@ -23,3 +23,22 @@
 4. /giveelytra:
     description: gives custom elytra to the player.
 ## **Player commands:**
+1. /slots
+    description: Slots rewards.
+2. /rtp
+    description: random teleport the player.
+3. /nv on
+    description: nightvision toggles on for the player.
+4. /nv off
+    description: nightvision toggles on for the player.
+5. /vaultbal
+    description: Player's current balance.
+### **Permissions**
+1.   rtp.others
+    description: perms to teleport with rtp command.
+2.   miner.nightvision
+    description: nightvision for players
+3.   miner.staff
+    description: Access to reload config, withdraw, and deposit, freeze, and unfreeze.
+4.   miner.silk
+    description: Access to silk touch spawners.
