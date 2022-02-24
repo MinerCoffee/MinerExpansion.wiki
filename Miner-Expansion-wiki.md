@@ -1,3 +1,6 @@
+# Welcome to the Miner Expansion wiki!
+Please read the wiki before submitting a issue or ticket via discord.
+Discord: https://discord.gg/2983WPGmSz
 ![](https://i.ibb.co/sbtcY2T/Original-Logo.png)
 ## **Features**
 ![minerexpansionfeatures](https://user-images.githubusercontent.com/34526505/155603837-c5989988-ff91-4382-8dd3-0098eda109d7.png)
