@@ -1,5 +1,5 @@
 ![](https://i.ibb.co/sbtcY2T/Original-Logo.png)
-# **Features**
+## **Features**
 ![minerexpansionfeatures](https://user-images.githubusercontent.com/34526505/155603837-c5989988-ff91-4382-8dd3-0098eda109d7.png)
 ## **Crafting recipes**
 ![minerexpansionrecipes](https://user-images.githubusercontent.com/34526505/155606914-7cfde4c0-8361-4bdc-93cc-3b73b8370a55.png)
