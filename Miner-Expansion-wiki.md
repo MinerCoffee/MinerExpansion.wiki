@@ -47,3 +47,35 @@
     description: grapplinghook to transport.
 4. /giveelytra:
     description: gives custom elytra to the player.
+## **Features descriptions:**
+
+### _Usage of Elytra:_
+**To launch:**
+Hold hold shift to charge up a jump boost. Keep holding shift, look at the ground and jump. Eventually, you will be launched into the sky.
+
+**Current features:**
+* Sounds effects while start launch.
+* Crash protection
+* Cooldown of 4 seconds.
+* Faster flying mechanics.
+* Custom enchantments.
+
+### _Grapping hook:_
+**Current features:**
+* No commands necessary.​
+* Pull yourself to locations.​
+* Pull entities to you.​
+* Ready to go!
+### _RTP:_
+**Current features:**
+* enable features via config
+* setting a world border in the config.
+* Cooldown timer setup via config
+### _Throwingaxe:_
+* Comes back to your after right clicking.
+* Deals fair amount damage
+### _BanGui:_
+* Quick way to ban a player
+* Able to see their health, bal, exp
+### _Admin settings:_
+* Check config for more information.
