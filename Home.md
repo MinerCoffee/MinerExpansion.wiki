@@ -17,6 +17,10 @@ Discord: https://discord.gg/2983WPGmSz
     description: nightvision toggles on for the player.
 5. /vaultbal
     description: Player's current balance.
+6. /supplydrop
+    description: able to use the cmd.
+7. /supplydrop dropname
+    description: able to use a supply drop.
 ## **Admin Commands:**
 1. /mereload
     description: reloads the config.
@@ -41,6 +45,10 @@ Discord: https://discord.gg/2983WPGmSz
     description: Access to reload config, withdraw, and deposit, freeze, and unfreeze.
 4.   miner.silk
     description: Access to silk touch spawners.
+5.  supplydrop.use
+
+6. supplydrop.use.DROPNAME
+
 ## **Custom items commands:**
 1. /givethrowingaxe
    description: gives throwingaxe to the player.
@@ -80,8 +88,6 @@ Hold hold shift to charge up a jump boost. Keep holding shift, look at the groun
 ### _BanGui:_
 * Quick way to ban a player
 * Able to see their health, bal, exp
-### _Admin settings:_
-* Check config for more information.
 ### _Envoys:_
 Creating a new supplydrop:
 - Execute the command: /editsupplydrop dropname
@@ -99,7 +105,7 @@ Deleting a supplydrop:
 
 Requesting a supplydrop:
 - Execute the command: /supplydrop dropname
-- Wait a few seconds... :)
+- Wait a few seconds. :)
 
 Creating an envoy:
 - Execute the command: /envoy create envoyname
@@ -125,10 +131,6 @@ Deleting an envoy:
 
 Starting an envoy:
 - Execute the command: /envoy start envoyname
-
-Permissions:
-- /supplydrop : supplydrop.use
-- /supplydrop dropname : supplydrop.use.DROPNAME
 - all other commands: miner.staff (will change soon if requested)
 
 Config:
@@ -136,3 +138,5 @@ Config:
 - can place torches around drop when it lands
 - can toggle cool glider made of banners that falls with it (can not promise it perfectly syncs with drop)
 - all messages are configurable
+### _Admin settings:_
+* Check config for more information.
