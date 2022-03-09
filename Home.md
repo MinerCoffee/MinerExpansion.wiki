@@ -36,6 +36,8 @@ Discord: https://discord.gg/2983WPGmSz
     description: removes money to the players balance.
 7. /admin bangui
     description: A simple ban gui system.
+8. /staffhome
+    description: The sets a temporary home for staff.
 ## **Permissions:**
 1.   rtp.others
     description: perms to teleport with rtp command.
@@ -46,8 +48,9 @@ Discord: https://discord.gg/2983WPGmSz
 4.   miner.silk
     description: Access to silk touch spawners.
 5.  supplydrop.use
-
 6. supplydrop.use.DROPNAME
+7.  chunkvisualizer.view:
+    description: Gives/Grant access to chunk visualization.
 
 ## **Custom items commands:**
 1. /givethrowingaxe
@@ -82,18 +85,29 @@ Hold hold shift to charge up a jump boost. Keep holding shift, look at the groun
 * enable features via config
 * setting a world border in the config.
 * Cooldown timer setup via config
+### _RTP-Pods:_
+* Customizable blocks.
+* Customizable message.
+* Safety checks while teleporting.
 ### _Throwingaxe:_
 * Comes back to your after right clicking.
 * Deals fair amount damage
 ### _BanGui:_
 * Quick way to ban a player
 * Able to see their health, bal, exp
+### Chuck-Visualizer:
+* Able to see chucks on Bedrock/Java platforms.
+* Easy to understand.
+### StaffHomes:
+* Customizable Messages
+* History of staff members homes.
+* /staffhome help menu will show in chat.
+* Toggle enable feature.
 ### _Envoys:_
 Creating a new supplydrop:
 - Execute the command: /editsupplydrop dropname
 - Add the items which you want for the drop
 - Close the GUI, it will automatically save
-
 Updating a supplydrop:
 - Execute the command: /editsupplydrop dropname
 - The previous loadout will appear in the GUI
