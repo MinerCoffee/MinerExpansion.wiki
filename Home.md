@@ -7,7 +7,7 @@ Discord: https://discord.gg/2983WPGmSz
 ## **Crafting recipes**
 ![minerexpansionrecipes](https://user-images.githubusercontent.com/34526505/155606914-7cfde4c0-8361-4bdc-93cc-3b73b8370a55.png)
 ## **Player commands:**
-1. /slots
+1. /megamillion
     description: Slots rewards.
 2. /rtp
     description: random teleport the player.
@@ -62,7 +62,12 @@ Discord: https://discord.gg/2983WPGmSz
 4. /giveelytra:
     description: gives custom elytra to the player.
 ## **Features descriptions:**
-
+### Ore Alerts:
+= Ore counter.
+- Checks 10 customizable blocks.
+### Spawners:
+= Can silk touch a spawner.
+- Change the drop rate.
 ### _Usage of Elytra:_
 **To launch:**
 Hold hold shift to charge up a jump boost. Keep holding shift, look at the ground and jump. Eventually, you will be launched into the sky.
@@ -92,7 +97,7 @@ Hold hold shift to charge up a jump boost. Keep holding shift, look at the groun
 ### _Throwingaxe:_
 * Comes back to your after right clicking.
 * Deals fair amount damage
-### _BanGui:_
+### _BanGui: (temporary disabled)_
 * Quick way to ban a player
 * Able to see their health, bal, exp
 ### Chuck-Visualizer:
@@ -103,6 +108,9 @@ Hold hold shift to charge up a jump boost. Keep holding shift, look at the groun
 * History of staff members homes.
 * /staffhome help menu will show in chat.
 * Toggle enable feature.
+### Custom Enchantments:
+- VeinMiner: Mines the same type block in a small radius.
+- Telepathy: puts the blocks broken into your inventory.
 ### _Envoys:_
 Creating a new supplydrop:
 - Execute the command: /editsupplydrop dropname
@@ -152,5 +160,17 @@ Config:
 - can place torches around drop when it lands
 - can toggle cool glider made of banners that falls with it (can not promise it perfectly syncs with drop)
 - all messages are configurable
+### Warps:
+- setwarp name
+- deletwarp name
+= warp name
+- You can set warps.
+- A built-in warpgui
+- 21 warp-gui slots.
+### MegaMillion:
+- Toggle feature.
+- Can be executive by /megamillion
+- Customizable rewards and amount in the config.yml
+- Customizable "fee" material & amount.
 ### _Admin settings:_
 * Check config for more information.
