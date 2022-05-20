@@ -5,7 +5,7 @@ Discord: https://discord.gg/2983WPGmSz
 ## **Features**
 Coming soon I had a outdated one.
 ## **Crafting recipes**
-![minerexpansionrecipes](https://user-images.githubusercontent.com/34526505/155606914-7cfde4c0-8361-4bdc-93cc-3b73b8370a55.png)
+Coming soon I had a outdated one.
 ## **Player commands:**
 1. /megamillion
     description: Slots rewards.
