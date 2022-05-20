@@ -3,7 +3,7 @@ Please read the wiki before submitting a issue or ticket via discord.
 Discord: https://discord.gg/2983WPGmSz
 ![](https://i.ibb.co/sbtcY2T/Original-Logo.png)
 ## **Features**
-![minerexpansionfeatures](https://user-images.githubusercontent.com/34526505/155603837-c5989988-ff91-4382-8dd3-0098eda109d7.png)
+Coming soon I had a outdated one.
 ## **Crafting recipes**
 ![minerexpansionrecipes](https://user-images.githubusercontent.com/34526505/155606914-7cfde4c0-8361-4bdc-93cc-3b73b8370a55.png)
 ## **Player commands:**
@@ -160,13 +160,6 @@ Config:
 - can place torches around drop when it lands
 - can toggle cool glider made of banners that falls with it (can not promise it perfectly syncs with drop)
 - all messages are configurable
-### Warps:
-- setwarp name
-- deletwarp name
-= warp name
-- You can set warps.
-- A built-in warpgui
-- 21 warp-gui slots.
 ### MegaMillion:
 - Toggle feature.
 - Can be executive by /megamillion
