@@ -59,8 +59,6 @@ Coming soon I had a outdated one.
     description: Reverse all damage to the player.
 3. /givegrapplinghook:
     description: grapplinghook to transport.
-4. /giveelytra:
-    description: gives custom elytra to the player.
 ## **Features descriptions:**
 ### Ore Alerts:
 = Ore counter.
@@ -111,55 +109,6 @@ Hold hold shift to charge up a jump boost. Keep holding shift, look at the groun
 ### Custom Enchantments:
 - VeinMiner: Mines the same type block in a small radius.
 - Telepathy: puts the blocks broken into your inventory.
-### _Envoys:_
-Creating a new supplydrop:
-- Execute the command: /editsupplydrop dropname
-- Add the items which you want for the drop
-- Close the GUI, it will automatically save
-Updating a supplydrop:
-- Execute the command: /editsupplydrop dropname
-- The previous loadout will appear in the GUI
-- Change the items around
-- Close the GUI, it will automatically save
-
-Deleting a supplydrop:
-- Execute the command: /deletesupplydrop dropname
-
-Requesting a supplydrop:
-- Execute the command: /supplydrop dropname
-- Wait a few seconds. :)
-
-Creating an envoy:
-- Execute the command: /envoy create envoyname
-
-Specifying boundaries for an envoy:
-- Execute the command while standing at the first corner of an envoy zone: /envoy pos1 envoyname
-- Execute the command while standing at the second corner of an envoy zone: /envoy pos2 envoyname
-
-Adding a drop to an envoy:
-- Execute the command: /envoy adddrop envoyname dropname chance(whole number, sorry)
-
-Removing a drop from an envoy:
-- Execute the command: /envoy removedrop envoyname dropname
-
-Setting the length of an envoy:
-- Execute the command: /envoy setlength envoyname length(minutes, whole number as well)
-
-Setting the drop count of an envoy:
-- Execute the command: /envoy setdropcount envoyname dropcount
-
-Deleting an envoy:
-- Execute the command: /envoy delete envoyname
-
-Starting an envoy:
-- Execute the command: /envoy start envoyname
-- all other commands: miner.staff (will change soon if requested)
-
-Config:
-- drop height can be set to height relative to player or at build limit
-- can place torches around drop when it lands
-- can toggle cool glider made of banners that falls with it (can not promise it perfectly syncs with drop)
-- all messages are configurable
 ### MegaMillion:
 - Toggle feature.
 - Can be executive by /megamillion
